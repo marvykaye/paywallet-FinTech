@@ -1,0 +1,27 @@
+:root{--ink:#12263A;--bg:#EEF2F4;--card:#fff;--teal:#0B7A75;--amber:#E0A526;--red:#C8452D;--mute:#5F7285;--line:#D5DDE3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0}
+main{max-width:760px;margin:0 auto;padding:16px 16px 48px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.balance{background:var(--ink);color:#fff;border:0}
+.balance small{color:#9FB3C4}
+.big{font-size:clamp(2.4rem,10vw,3.6rem);font-weight:800;letter-spacing:-.02em}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+form{display:grid;gap:10px}
+input{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;width:100%}
+input:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+button{font:inherit;font-weight:600;padding:11px 16px;border:0;border-radius:8px;background:var(--teal);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal)}
+.balance button.ghost{color:#fff;border-color:#4A6178}
+.err{color:var(--red);font-weight:600}.ok{color:var(--teal);font-weight:600}
+.tx{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.tx:first-child{border-top:0}.in{color:var(--teal)}.out{color:var(--ink)}.blocked{color:var(--red);text-decoration:line-through}
+.alert{border-left:4px solid var(--red);padding:6px 12px;margin:8px 0;background:#FBEFEC;border-radius:0 8px 8px 0}
+.bars{display:flex;align-items:flex-end;gap:6px;height:120px}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;height:100%;font-size:11px;color:var(--mute);text-align:center}
+.bars i{display:block;border-radius:3px 3px 0 0}
+.legend{display:flex;gap:14px;font-size:14px;color:var(--mute)}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.qr{width:180px;height:180px}
+@media (prefers-reduced-motion:no-preference){button{transition:filter .15s}button:hover{filter:brightness(1.1)}}
