@@ -3,7 +3,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 const money = (c) => (Number(c) / 100).toLocaleString(undefined, { style: 'currency', currency: 'USD' });
 
 async function api(path, token, body) {
-  const res = await fetch('/api' + path, {
+  const res = await fetch((import.meta.env.VITE_API_URL || '') '/api' + path, {
     method: body ? 'POST' : 'GET',
     headers: { 'Content-Type': 'application/json', ...(token && { Authorization: 'Bearer ' + token }) },
     body: body && JSON.stringify(body),
